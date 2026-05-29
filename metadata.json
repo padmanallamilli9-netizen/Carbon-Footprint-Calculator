@@ -1,0 +1,7 @@
+{
+  "name": "AutoCarbon Tracker",
+  "description": "Automated carbon footprint tracking for electricity and transport using location and distance calculations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
